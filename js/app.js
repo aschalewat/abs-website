@@ -51,4 +51,19 @@
       ]));
     });
   }).catch(function () { nl.textContent = 'News is unavailable right now.'; });
+
+  // Donations: Stripe Payment Links configured in js/donate-config.js
+  (function () {
+    var cfg = window.ABS_DONATE || {}, box = document.getElementById('donate-options');
+    if (/[?&]donation=thanks\b/.test(location.search)) document.getElementById('donate-thanks').hidden = false;
+    var n = 0;
+    (cfg.presets || []).forEach(function (p) {
+      if (!p.link || !/^https:\/\/(buy|donate)\.stripe\.com\//.test(p.link)) return;
+      box.appendChild(el('a', { className: 'btn', href: p.link, rel: 'noopener' }, ['Donate ' + p.label])); n++;
+    });
+    if (/^https:\/\/(buy|donate)\.stripe\.com\//.test(cfg.customAmountLink || '')) {
+      box.appendChild(el('a', { className: 'btn btn-alt', href: cfg.customAmountLink, rel: 'noopener' }, ['Donate another amount'])); n++;
+    }
+    if (!n) document.getElementById('donate-fallback').hidden = false;
+  })();
 })();

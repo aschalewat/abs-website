@@ -67,8 +67,12 @@
   <section id="donate" class="section alt">
     <div class="container center">
       <h2>Donations</h2>
-      <p>Support our broadcasts. Payment link coming soon.</p>
-      <a class="btn" href="#contact">Ask how to give</a>
+      <div id="donate-thanks" class="thanks" role="status" hidden>
+        <strong>Thank you for your donation!</strong> Your support keeps our broadcasts on the air. A receipt has been emailed to you by Stripe.
+      </div>
+      <p>Support our broadcasts with a one-time donation. Payments are processed securely by Stripe; we never see your card details.</p>
+      <div id="donate-options" class="amounts" aria-label="Donation amount"></div>
+      <p id="donate-fallback" class="muted" hidden>Online giving is not enabled yet. <a href="#contact">Ask how to give</a>.</p>
     </div>
   </section>
 
@@ -104,6 +108,7 @@
   </div>
   <p class="copy">© <span id="yr"></span> Asrat Broadcasting Services. News summaries link to their original publishers.</p>
 </footer>
+<script src="js/donate-config.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

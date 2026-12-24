@@ -47,3 +47,7 @@ h2{color:var(--blue);margin:0 0 8px;font-size:1.8rem;border-left:5px solid var(-
  .nav{display:none;width:100%;flex-direction:column;margin:0}
  .nav.open{display:flex}
 }
+.amounts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:16px 0}
+.btn-alt{background:var(--blue)}.btn-alt:hover{background:var(--blue-d)}
+.thanks{background:#e6f6ec;border:1px solid #9ad3ae;color:#14532d;border-radius:8px;padding:14px 18px;margin:0 auto 20px;max-width:640px}
+.thanks[hidden],#donate-fallback[hidden]{display:none}
