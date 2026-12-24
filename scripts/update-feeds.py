@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch the latest YouTube videos and Ethiopia news into site/data/*.json.
+"""Fetch the latest YouTube videos and Ethiopia news into data/*.json.
 
 Standard library only. No API keys needed: uses the public YouTube channel
 RSS feed and the Google News RSS search feed.
@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 HANDLE = "AsratSatelliteTV"
-DATA = Path(__file__).resolve().parent.parent / "site" / "data"
+DATA = Path(__file__).resolve().parent.parent / "data"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; abs-site-feed/1.0)"}
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
       "m": "http://search.yahoo.com/mrss/"}

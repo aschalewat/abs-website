@@ -36,8 +36,8 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # The website lives in site/ (index.html must be at the artifact root)
-          path: 'site'
+          # The website lives at the repo root (index.html must be at the artifact root)
+          path: '.'
 
       - name: Deploy to GitHub Pages
         id: deployment
