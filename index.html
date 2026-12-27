@@ -23,6 +23,7 @@
       <a href="#about">About</a>
       <a href="#videos">Videos</a>
       <a href="#news">News and Updates</a>
+      <a href="#chat">News Chat</a>
       <a href="#donate">Donations</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -62,6 +63,20 @@
     <h2>News and Updates: Ethiopia</h2>
     <p class="sub">Top stories about Ethiopia from sources around the world, with short summaries. <span id="news-updated"></span></p>
     <div id="news-list" class="news" aria-live="polite"><p class="muted">Loading news…</p></div>
+  </section>
+
+  <section id="chat" class="container section">
+    <h2>ዜና ረዳት · News Chat (አማርኛ)</h2>
+    <p class="sub">Ask about Ethiopia in Amharic. Answers are AI-generated from the news above and may be incomplete or out of date; please check the linked sources.</p>
+    <div class="chat">
+      <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-label="Chat messages"></div>
+      <p id="chat-disabled" class="muted" hidden>The chat is not enabled yet.</p>
+      <form id="chat-form" class="chat-form">
+        <label for="chat-input" class="sr">መልዕክት</label>
+        <textarea id="chat-input" lang="am" rows="2" maxlength="500" placeholder="ጥያቄዎን እዚህ ይጻፉ…" required></textarea>
+        <div class="chat-row"><span id="chat-count" class="muted">0/500</span><button id="chat-send" class="btn btn-alt" type="submit">ላክ</button></div>
+      </form>
+    </div>
   </section>
 
   <section id="donate" class="section alt">
@@ -110,5 +125,7 @@
 </footer>
 <script src="js/donate-config.js"></script>
 <script src="js/app.js"></script>
+<script src="js/chat-config.js"></script>
+<script src="js/chat.js"></script>
 </body>
 </html>

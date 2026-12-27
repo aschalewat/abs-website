@@ -25,3 +25,16 @@ Setup (site owner):
 5. Commit to `main` to deploy. Test first with Stripe test mode links (card 4242 4242 4242 4242).
 
 Only `buy.stripe.com` and `donate.stripe.com` HTTPS URLs are accepted by the page.
+
+## Amharic news chat (Cloudflare Worker)
+
+The "News Chat" section lets visitors chat in Amharic about Ethiopian news. GitHub Pages is static and cannot hold an API key, so the model call goes through a small Cloudflare Worker in `worker/` that keeps the key as a secret, enforces input limits (500 chars/message, 6 turns, 8 KB body, 700 output tokens), CORS allow-list, and per-IP rate limiting (8 requests/minute), and grounds answers in `data/news.json`. The chat UI stays hidden ("not enabled yet") until an endpoint is configured.
+
+Setup (site owner):
+1. Create an Anthropic API key (set a monthly spend limit in the Console) and a free Cloudflare account.
+2. `cd worker && npx wrangler login && npx wrangler secret put ANTHROPIC_API_KEY` (paste the key when prompted; never commit it).
+3. `npx wrangler deploy`, then copy the `https://abs-chat.<account>.workers.dev` URL into `js/chat-config.js` (`endpoint`).
+4. If the site is served from a different origin (custom domain), update `ALLOWED_ORIGINS` in `worker/wrangler.toml`.
+5. Commit to `main` to deploy the page.
+
+Tests: `cd worker && npm test` (Node 20+, no dependencies).
