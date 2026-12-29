@@ -1,19 +1,12 @@
 {
-  "updated": "2026-12-29T17:21:09.169443+00:00",
+  "updated": "2026-12-29T23:44:26.340946+00:00",
   "articles": [
     {
-      "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
-      "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T14:24:30+00:00",
-      "summary": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict."
-    },
-    {
-      "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T11:55:12+00:00",
-      "summary": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia."
+      "title": "Thousands Flee As Fighting Rages Near Sudan-Ethiopia Border",
+      "url": "https://allafrica.com/stories/202612290483.html",
+      "source": "Daily Trust via allAfrica",
+      "published": "2026-12-29T21:08:38+00:00",
+      "summary": "Thousands of civilians have fled their homes in eastern Sudan as fighting rages near the border with Ethiopia, the United Nations said on Sunday, raising fears that a new front could open in the country's nearly four-year war."
     },
     {
       "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
@@ -44,13 +37,6 @@
       "summary": "Ethiopia is significantly bolstering its international standing and diplomatic reach, driven by internal unity, robust economic progress, and an expanding role in regional peace and security, according to veteran diplomat Ambassador Ibrahim Idris."
     },
     {
-      "title": "Ethiopian Defense Force Bolsters Institutional Strength Through Domestic Industry Growth",
-      "url": "https://allafrica.com/stories/202612290064.html",
-      "source": "ENA via allAfrica",
-      "published": "2026-12-29T04:58:24+00:00",
-      "summary": "Addis Ababa, December 28, 2026 (ENA) -- The Ethiopian National Defense Force (ENDF) has reaffirmed that strengthening domestic defense industries is critical to enhancing institutional capacity, technological advancement, and military self-reliance."
-    },
-    {
       "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
       "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -58,17 +44,31 @@
       "summary": "The diplomatic row comes amid escalating fighting along the border between the two countries."
     },
     {
-      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSUlvWGRqWEI1dVdkS3pDVWtNLXdEWEhRYnJLeHFrZ2JqNXQ2bVp4YWpBMU5WdGZqN3pxdk1pSHU2TmZ0dUotT3RoMEVHRG1aYXE4V3lMY3c4UTRFa2EtSWJBYzdfLUVneVZwalQ1d3JnZ0ROSWtCNWJOYmtUQVZmQkpWaHlQZGRBUk1sRnBoWEJfdzd5d1pxNDB3eF9MeTJtR2ZXQkp2d9IBrAFBVV95cUxQNWE0eXRPT1dxLXFkRUpOU0NZdWZJMk1uWnlQMVowWkxhc3NHcHRFVXFsZlhpUkkteEtmZmdrNzQ1MTB3SzdLY0VFdFlmNkRoR081V2NjOGdNMzJ3cTdRMDF0SGYzbS1LU1dyQVZURDRwLVE1UFVLNEVudU1MbjBtWE1PZmZTcDZXUzZWZlpPMVozdkF5N1RKVVhTMEdTaVhxUWs3c05IZU5SV0ZL?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T02:13:49+00:00",
+      "title": "Ethiopia has a new emperor",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEhCb3NUYzFqMXFTM05mYW1xeDI0a1Z6U3NHN2tnbDY2RFBwS2tvQm1FYkVFZ0VYRW9PTWN6QktzV3loR2VCTEk3MkpOY3JBNmI3NzV5NWcyMUREX3c1TjdobGhsd01XOE0tRkc3WW5TNlI4WEVYUFR3OUphTWtRYUFycEM?oc=5",
+      "source": "Financial Times",
+      "published": "2026-12-29T15:13:09+00:00",
       "summary": ""
     },
     {
-      "title": "Ethiopia or the SAF, who is the Aggressor?",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFRMVXo0Vzc5S3lhNzYwMWZpbXk1S1QtSTV2QnRZV0ZBckZvbnJ2dGZOOUhxNVJzUlJ3VWd4RUVCWTIwSElaUWpEUDg4dFU4X3NZc1FDTjR6Vm9RR3VhZDY1X1J0R05uc0pEclBkU3RfYnRfbDg2d1JFblVXMVlpaw?oc=5",
+      "title": "Sudanese army reinforces eastern front against RSF amid tensions with Ethiopia: Report",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUJhZ3pKUlhCUFZ2aWFzTU04T2JnRGhWLUM1S3B3MFZFNDBiNFV1Y1NMWW9VdTRGNFNYNlF1T0xLSzMtZnJBSFBlMFl6aFVjUFpLY2JLcEJJVWtWNF90cW9xUXI3ZXBpYzI4Q2RzQTctZ29zX2hWNTZ3aW9kU0dVQmZPZ1g2LTY4Ym9hSnl0MTNOcEpfcVpkM0VwckhmQXVWV1ZaaEE5MUpSUEhhbjltZnNvX0x3cGJ1WWdpZEZEeWg0Tk0?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2026-12-29T18:27:17+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEVLcGFXeGNILUVvTjEzaTgyeUJrVi1KTk1Ud0NSYWhRR2xUbnh4S3JFQmZoc1h3U3VWcGJ5b1dlWmhOM3lrZ3ZJa2JMS1VicENHRDdjenRfWkNmVXQxSlJpeHhLYWxqLW1IMGQ4ZER6cTZmMlRMOWJuTlhLQXFDSDJSV1lmNXFSZVJuc19HSUdLd0VkN0lLclN3N1IyZGZWc2x4VdIBqgFBVV95cUxNZzlSZTF5TXNBZDJPLXlkZ3NyR0dWNE9UUk4zVTF1RVNoaDU1cE1yNDlWVF9rZXBtMllqTmVtcWNfNXZPOFZveVZKSFpuT2VhMUxTS1VYMnZ0MDZaSjdjU1V3cGZXcnlYZ3YxeUk0ZUtlXy1rNDZCYmZhcjh1TFZwcFV6V1hEX3dnbER2cEpqbVVtb3BnR2YxdElQdFhYTVZMTmxWZjNsVm5YZw?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-29T15:25:42+00:00",
+      "summary": ""
+    },
+    {
+      "title": "As Ethiopia–Sudan Tensions Mount, the International Community Must Act",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGE2M3lHYVdnMm9QdXF4ZTdRTVBxWE1BWVc4R3pDSlhtRVg0R2lyenNvS2MwTkxzdjhTQTNrakhRZjdrUGlNdHY4cVo4QkdfQVRqSXJ0UkdhblMtb0l5bUl0TG90STI4QnphUGl3VV9JM240dmpEa2JCMFhqM0JtYVNUcllfaV9QdWZBT29vR29RVTIwSVkyXzhCSmJPZUM2cDlyNmtGdw?oc=5",
       "source": "horn review",
-      "published": "2026-12-29T12:20:30+00:00",
+      "published": "2026-12-29T12:17:44+00:00",
       "summary": ""
     }
   ]
